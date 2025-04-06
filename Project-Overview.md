@@ -81,6 +81,7 @@ Abhirath Koushik – *abhirath.koushik@colorado.edu*
 A shared schedule and milestones for the project can be found at Project Schedule.
 
 ## Demo Video Links
+the links are yet to be decided as of now.
 - Parth Varsani: *link*
 - Abhirath Koushik: *link*
 
