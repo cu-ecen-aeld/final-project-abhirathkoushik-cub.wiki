@@ -52,16 +52,35 @@ GPIO Control of Actuators (Relay + LED): This includes safe activation and shutd
 Custom Yocto Layer (meta-distributed-control): A brand new layer is created from scratch to include drivers, configuration fragments, systemd units, and daemon recipes for both client and server functionality.
 
 ## Shared Material
-
+This project uses yocto build setup covered in this AESD course.
+Running yocto on Raspberry Pi 3B: https://docs.yoctoproject.org/
+Datasheet of MCP2515: https://handsontec.com/dataspecs/module/Networking/MCP2515%20CAN%20Module.pdf
 
 ## Source Code Organization
+The Yocto build environment and application code are organized into separate repositories for modularity and maintainability:
+Yocto Build System Repository: [Parth Varsani](https://github.com/cu-ecen-aeld/final-project-Parthvarsani13)
+Sensor & CAN Daemon Application Repository: [Abhirath Koushik](https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub)
 
 
-## Group Overview
+
+## 👥 Group Overview
+
+This project is being completed by a group of two members:
+
+| **Team Member**       | **Responsibility**                                                                 |
+|------------------------|------------------------------------------------------------------------------------|
+| **Parth Varsani**      | - Yocto layer creation (`meta-distributed-control`)  <br> - Kernel driver configuration for MCP2515 (CAN), GPIO (LED, relay)  |
+| **Abhirath Koushik**   | - Raspberry Pi 4B board bring-up with Yocto <br> - PIR sensor integration over I2C |
+
+**Contact**:  
+Parth Varsani – *parth.varsani@colorado.edu*  
+Abhirath Koushik – *abhirath.koushik@colorado.edu*
 
 
 ## Schedule Page
-
+A shared schedule and milestones for the project can be found at Project Schedule.
 
 ## Demo Video Links
+- Parth Varsani: *link*
+- Abhirath Koushik: *link*
 
