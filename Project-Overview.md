@@ -1,8 +1,8 @@
-# 🚦 Motion Sensor-Based Appliance Control System
+# Motion Sensor-Based Appliance Control System
 
 ---
 
-## 📝 Overview
+## Overview
 
 The **Motion Sensor-Based Appliance Control System** is a project designed to enable cooperative control using two Raspberry Pi 4B devices. The goal is to detect motion using **PIR sensors** and coordinate appliance control using the **CAN protocol (MCP2515 over SPI)**.
 
@@ -17,7 +17,7 @@ The system is built using the **Yocto Project**, which provides a minimal, fully
 
 ---
 
-## 🎯 Project Goals
+## Project Goals
 
 - Detect and respond to human motion using PIR sensors on two Raspberry Pi 4B boards.
 - Enable **bidirectional communication** using the **CAN protocol** with **MCP2515 SPI modules**.
@@ -29,13 +29,13 @@ The system is built using the **Yocto Project**, which provides a minimal, fully
 
 ---
 
-## 🧱 Block Diagram
+## Block Diagram
 
 <img src="https://github.com/user-attachments/assets/2c80886f-3c7d-44a6-9cc7-9b792300b791" alt="Flowchart" width="500"/>
 
 ---
 
-## 🧰 Target Build System
+## Target Build System
 
 **Yocto** is the chosen build system to generate a minimal and custom Linux image for the Raspberry Pi 4B.  
 A custom meta-layer `meta-distributed-control` was created to manage:
@@ -46,7 +46,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ---
 
-## 🔌 Hardware Platform
+## Hardware Platform
 
 **Platform**: Raspberry Pi 4B (2 units)
 
@@ -68,7 +68,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ---
 
-## 🌐 Open Source Projects Used
+## Open Source Projects Used
 
 - [Yocto Project](https://www.yoctoproject.org) – Custom embedded Linux build system  
 - [meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi) – BSP layer for Raspberry Pi 4B  
@@ -78,7 +78,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ---
 
-## 📘 Previously Discussed Content
+## Previously Discussed Content
 
 - **Yocto Build System** (Assignment 6 – Yocto bring-up)  
 - **Character Drivers** using `open`, `ioctl`, `read`, `write`  
@@ -87,7 +87,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ---
 
-## 🚀 New Content
+## New Content
 
 - **MCP2515 CAN Controller Integration** over SPI with SocketCAN
 - **Bidirectional multi-board messaging** and state sync using CAN
@@ -98,7 +98,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ---
 
-## ♻️ Shared Material
+## Shared Material
 
 This project builds on concepts from ECEN 5713 but all code, recipes, and hardware configuration were developed from scratch in Spring 2025.
 
@@ -108,7 +108,7 @@ Useful references:
 
 ---
 
-## 📁 Source Code Organization
+## Source Code Organization
 
 - **Yocto Build System Repository**:  
   [`final-project-Parthvarsani13`](https://github.com/cu-ecen-aeld/final-project-Parthvarsani13)
@@ -118,7 +118,7 @@ Useful references:
 
 ---
 
-## 👥 Group Overview
+## Group Overview
 
 This project is being completed by a group of two members:
 
@@ -133,13 +133,13 @@ Abhirath Koushik – *abhirath.koushik@colorado.edu*
 
 ---
 
-## 📆 Schedule Page
+## Schedule Page
 
 A shared schedule and milestones for the project can be found at the [Project Schedule](https://github.com/users/abhirathkoushik-cub/projects/2).
 
 ---
 
-## 🎥 Demo Video Links
+## Demo Video Links
 
 *The links are yet to be decided as of now.*
 
