@@ -20,7 +20,7 @@ Design and develop a user-space daemon to manage motion detection and actuator c
 Use the Yocto Project to generate a lightweight, custom Linux image tailored for Raspberry Pi 4B, including all necessary drivers and services.
 
 ## Block Diagram
-<img src="https://github.com/user-attachments/assets/2c80886f-3c7d-44a6-9cc7-9b792300b791" alt="Flowchart" width="600"/>
+<img src="https://github.com/user-attachments/assets/2c80886f-3c7d-44a6-9cc7-9b792300b791" alt="Flowchart" width="400"/>
 
 
 ## Target Build System
