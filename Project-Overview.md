@@ -59,7 +59,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 **Documentation**: [Yocto Raspberry Pi Support](https://github.com/agherzan/meta-raspberrypi)
 
 **Hardware Requirements**:
-- 2 × Raspberry Pi 4B
+- 2 × Raspberry Pi 4
 - 2 × PIR Motion Sensors (I2C)
 - 2 × MCP2515 CAN Modules (SPI)
 - 1 × DC Motor (Server)
@@ -94,6 +94,10 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 This project builds on concepts from ECEN 5713 but all code, recipes, and hardware configuration were developed from scratch in Spring 2025.
 
 Useful references:
+- [Enabling CAN on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-CAN-on-Raspberry-Pi-Yocto)
+- [I2C on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto)
+- [SPI on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto)
+- [GPIO Kernel Driver on Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto)
 - [Yocto Documentation](https://docs.yoctoproject.org)
 - [MCP2515 Datasheet](https://handsontec.com/dataspecs/module/Networking/MCP2515%20CAN%20Module.pdf)
 
@@ -115,8 +119,8 @@ This project is being completed by a group of two members:
 
 | **Team Member**       | **Responsibility**                                                                 |
 |------------------------|------------------------------------------------------------------------------------|
-| **Parth Varsani**      | - Yocto layer creation (`meta-distributed-control`) <br> - Kernel driver configuration for MCP2515 (CAN), GPIO (LED, relay) <br> - Server-side daemon logic and integration |
-| **Abhirath Koushik**   | - Raspberry Pi 4B board bring-up <br> - PIR sensor integration over I2C <br> - Client-side CAN messaging and motion detection logic |
+| **Parth Varsani**      | - Yocto layer creation (`meta-aesd-project`) <br> - Kernel driver configuration for MCP2515 (CAN), GPIO (LED, relay) <br> - Server-side daemon logic and integration |
+| **Abhirath Koushik**   | - Raspberry Pi 4 board bring-up <br> - PIR sensor integration over I2C <br> - Client-side CAN messaging and motion detection logic |
 
 **Contact**:  
 Parth Varsani – *parth.varsani@colorado.edu*  
