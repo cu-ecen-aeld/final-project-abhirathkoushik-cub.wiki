@@ -4,27 +4,26 @@
 
 ## Overview
 
-The **Motion Sensor-Based Appliance Control System** is a project designed to enable cooperative control using two Raspberry Pi 4B devices. The goal is to detect motion using **PIR sensors** and coordinate appliance control using the **CAN protocol (MCP2515 over SPI)**.
+The **Motion Sensor-Based Appliance Control System** is a project designed to enable cooperative control using two Raspberry Pi 4 devices. The goal is to detect motion using **PIR sensors** and coordinate appliance control using the **CAN protocol (MCP2515 over SPI)**.
 
 - The **Client Pi** detects entrance motion and sends a signal over CAN.
 - The **Server Pi** responds by turning on:
-  - A **DC motor** (ventilation fan) via relay.
+  - A **DC motor** (ventilation fan).
   - An **LED** (room light).
 - The **Server Pi** then monitors for exit motion using its own PIR sensor.
   - Upon detecting exit, it powers down the motor and LED.
+  - Turns back on the PIR sensor of the Client Pi.
 
-The system is built using the **Yocto Project**, which provides a minimal, fully customizable Linux environment suitable for embedded control applications and real-time CAN-based communication.
+The system is built using the **Yocto Project**, which provides a customizable Linux environment suitable for embedded control applications and real-time CAN-based communication.
 
 ---
 
 ## Project Goals
 
-- Detect and respond to human motion using PIR sensors on two Raspberry Pi 4B boards.
+- Detect and respond to human motion using PIR sensors on two Raspberry Pi 4 boards.
 - Enable **bidirectional communication** using the **CAN protocol** with **MCP2515 SPI modules**.
-- Control actuators (relay and LED) using **GPIO** on the Server Pi.
-- Implement a **state-driven system** triggered by Client-side motion detection.
-- Interface PIR sensors using **custom I2C and GPIO drivers**.
-- Develop a **user-space daemon** for event-driven control using `poll()` and `timerfd`.
+- Control DC Fan and LED using **GPIO** on the Server Pi.
+- Implement a **state-machine based system** triggered by Client-side motion detection.
 - Utilize **Yocto** to generate a lightweight Linux image with integrated kernel drivers and services.
 
 ---
@@ -37,7 +36,7 @@ The system is built using the **Yocto Project**, which provides a minimal, fully
 
 ## Target Build System
 
-**Yocto** is the chosen build system to generate a minimal and custom Linux image for the Raspberry Pi 4B.  
+**Yocto** is the chosen build system to generate a minimal and custom Linux image for the Raspberry Pi 4.  
 A custom meta-layer `meta-distributed-control` was created to manage:
 
 - MCP2515 CAN driver and overlays  
@@ -48,9 +47,9 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ## Hardware Platform
 
-**Platform**: Raspberry Pi 4B (2 units)
+**Platform**: Raspberry Pi 4 (2 units)
 
-**Support**: Raspberry Pi 4B is supported via the Yocto `meta-raspberrypi` layer, which includes:
+**Support**: Raspberry Pi 4 is supported via the Yocto layer, which includes:
 
 - Device tree overlays
 - SPI and I2C interfaces
@@ -63,38 +62,30 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 - 2 × Raspberry Pi 4B
 - 2 × PIR Motion Sensors (I2C)
 - 2 × MCP2515 CAN Modules (SPI)
-- 1 × Relay + DC Motor (Server)
+- 1 × DC Motor (Server)
 - 1 × LED (Server)
 
 ---
 
 ## Open Source Projects Used
 
-- [Yocto Project](https://www.yoctoproject.org) – Custom embedded Linux build system  
-- [meta-raspberrypi](https://github.com/agherzan/meta-raspberrypi) – BSP layer for Raspberry Pi 4B  
+- [Yocto Project](https://www.yoctoproject.org) – Custom embedded Linux build system 
 - [SocketCAN](https://www.kernel.org/doc/Documentation/networking/can.txt) – CAN protocol stack in Linux  
 - [can-utils](https://github.com/linux-can/can-utils) – CAN test/debug tools  
-- [HC-SR501 PIR Datasheet](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR501.pdf) – PIR sensor reference
 
 ---
 
 ## Previously Discussed Content
 
-- **Yocto Build System** (Assignment 6 – Yocto bring-up)  
-- **Character Drivers** using `open`, `ioctl`, `read`, `write`  
-- **Timers & Sleep** in user-space using `timerfd`, `poll()`  
-- Creating standalone Linux builds linked to GitHub repositories
+- **Yocto Build System** (Assignment 6 – Yocto bring-up)   
 
 ---
 
 ## New Content
 
 - **MCP2515 CAN Controller Integration** over SPI with SocketCAN
-- **Bidirectional multi-board messaging** and state sync using CAN
 - **PIR Sensor integration via I2C** and GPIO event handling
-- **GPIO Control of actuators** (relay and LED)
-- **Custom Yocto Layer**: `meta-distributed-control` for layering, recipes, systemd units, and config fragments
-- **User-space daemon** using `poll()` and `timerfd` for real-time control loop
+- **Custom Yocto Layer**: `meta-aesd-project` for layering, recipes, systemd units, and config fragments
 
 ---
 
