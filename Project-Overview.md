@@ -102,11 +102,9 @@ GPIO Kernel Driver on Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-b
 
 ## Source Code Organization
 
-- **Yocto Build System Repository**:  
-  [`final-project-Parthvarsani13`](https://github.com/cu-ecen-aeld/final-project-Parthvarsani13)
+- **Yocto Build System Repository**: [final-project-Parthvarsani13](https://github.com/cu-ecen-aeld/final-project-Parthvarsani13)
 
-- **CAN Daemon Application Repository**:  
-  [`final-project-abhirathkoushik-cub`](https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub)
+- **CAN Daemon Application Repository**: [final-project-abhirathkoushik-cub](https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub)
 
 ---
 
