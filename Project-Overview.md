@@ -78,7 +78,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 ## Previously Discussed Content
 
 - **Yocto Build System** (Assignment 6 – Yocto bring-up)   
-
+- **Concepts** (Sleep and Timers, Kernel Debug techniques)
 ---
 
 ## New Content
@@ -89,7 +89,8 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ---
 
-Shared Material
+## Shared Material
+
 This project uses yocto build setup covered in this AESD course.
 
 - Running yocto on Raspberry Pi Yocto: https://docs.yoctoproject.org/
