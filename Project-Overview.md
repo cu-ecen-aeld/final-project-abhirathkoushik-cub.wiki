@@ -89,17 +89,14 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 ---
 
-## Shared Material
-
-This project builds on concepts from ECEN 5713 but all code, recipes, and hardware configuration were developed from scratch in Spring 2025.
-
-Useful references:
-- [Enabling CAN on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-CAN-on-Raspberry-Pi-Yocto)
-- [I2C on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto)
-- [SPI on Raspberry Pi Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto)
-- [GPIO Kernel Driver on Yocto](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto)
-- [Yocto Documentation](https://docs.yoctoproject.org)
-- [MCP2515 Datasheet](https://handsontec.com/dataspecs/module/Networking/MCP2515%20CAN%20Module.pdf)
+Shared Material
+This project uses yocto build setup covered in this AESD course.
+Running yocto on Raspberry Pi Yocto: https://docs.yoctoproject.org/
+Enabling CAN on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-CAN-on-Raspberry-Pi-Yocto
+Datasheet of MCP2515: https://handsontec.com/dataspecs/module/Networking/MCP2515%20CAN%20Module.pdf
+I2C on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto
+SPI on Raspberry Pi Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-SPI-on-Raspberry-Pi-Yocto
+GPIO Kernel Driver on Yocto: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/GPIO-Kernel-Driver-on-Yocto
 
 ---
 
