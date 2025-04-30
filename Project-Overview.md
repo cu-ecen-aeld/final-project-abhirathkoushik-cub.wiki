@@ -4,15 +4,15 @@
 
 ## Overview
 
-The **Motion Sensor-Based Appliance Control System** is a project designed to enable cooperative control using two Raspberry Pi 4 devices. The goal is to detect motion using **PIR sensors** and coordinate appliance control using the **CAN protocol (MCP2515 over SPI)**.
+The **Motion Sensor-Based Appliance Control System** is a project designed to enable cooperative control using two Raspberry Pi 4 devices. The goal is to detect motion using **Proximity sensors** and coordinate appliance control using the **CAN protocol (MCP2515 over SPI)**.
 
 - The **Client Pi** detects entrance motion and sends a signal over CAN.
 - The **Server Pi** responds by turning on:
   - A **DC motor** (ventilation fan).
   - An **LED** (room light).
-- The **Server Pi** then monitors for exit motion using its own PIR sensor.
+- The **Server Pi** then monitors for exit motion using its own Proximity sensor.
   - Upon detecting exit, it powers down the motor and LED.
-  - Turns back on the PIR sensor of the Client Pi.
+  - Turns back on the Proximity sensor of the Client Pi.
 
 The system is built using the **Yocto Project**, which provides a customizable Linux environment suitable for embedded control applications and real-time CAN-based communication.
 
@@ -20,7 +20,7 @@ The system is built using the **Yocto Project**, which provides a customizable L
 
 ## Project Goals
 
-- Detect and respond to human motion using PIR sensors on two Raspberry Pi 4 boards.
+- Detect and respond to human motion using Proximity sensors on two Raspberry Pi 4 boards.
 - Enable **bidirectional communication** using the **CAN protocol** with **MCP2515 SPI modules**.
 - Control DC Fan and LED using **GPIO** on the Server Pi.
 - Implement a **state-machine based system** triggered by Client-side motion detection.
@@ -60,7 +60,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 
 **Hardware Requirements**:
 - 2 × Raspberry Pi 4
-- 2 × PIR Motion Sensors (I2C)
+- 2 × Proximity Sensors (I2C)
 - 2 × MCP2515 CAN Modules (SPI)
 - 1 × DC Motor (Server)
 - 1 × LED (Server)
@@ -84,7 +84,7 @@ A custom meta-layer `meta-distributed-control` was created to manage:
 ## New Content
 
 - **MCP2515 CAN Controller Integration** over SPI with SocketCAN
-- **PIR Sensor integration via I2C** and GPIO event handling
+- **Proximity Sensor integration via I2C** and GPIO event handling
 - **Custom Yocto Layer**: `meta-aesd-project` for layering, recipes, systemd units, and config fragments
 
 ---
@@ -117,7 +117,7 @@ This project is being completed by a group of two members:
 | **Team Member**       | **Responsibility**                                                                 |
 |------------------------|------------------------------------------------------------------------------------|
 | **Parth Varsani**      | - Yocto layer creation (`meta-aesd-project`) <br> - Kernel driver configuration for MCP2515 (CAN), GPIO (LED, relay) <br> - Server-side daemon logic and integration |
-| **Abhirath Koushik**   | - Raspberry Pi 4 board bring-up <br> - PIR sensor integration over I2C <br> - Client-side CAN messaging and motion detection logic |
+| **Abhirath Koushik**   | - Raspberry Pi 4 board bring-up <br> - Proximity sensor integration over I2C <br> - Client-side CAN messaging and motion detection logic |
 
 **Contact**:  
 Parth Varsani – *parth.varsani@colorado.edu*  
