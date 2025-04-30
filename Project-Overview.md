@@ -6,11 +6,11 @@
 
 The **Motion Sensor-Based Appliance Control System** is a project designed to enable cooperative control using two Raspberry Pi 4 devices. The goal is to detect motion using **Proximity sensors** and coordinate appliance control using the **CAN protocol (MCP2515 over SPI)**.
 
-- The **Client Pi** detects entrance motion and sends a signal over CAN.
-- The **Server Pi** responds by turning on:
+- The **Server Pi** detects entrance motion and sends a signal over CAN.
+- The **Client Pi** responds by turning on:
   - A **DC motor** (ventilation fan).
   - An **LED** (room light).
-- The **Server Pi** then monitors for exit motion using its own Proximity sensor.
+- The **Client Pi** then monitors for exit motion using its own Proximity sensor.
   - Upon detecting exit, it powers down the motor and LED.
   - Turns back on the Proximity sensor of the Client Pi.
 
