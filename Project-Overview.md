@@ -131,9 +131,9 @@ A shared schedule and milestones for the project can be found at the [Project Sc
 
 ---
 
-## Demo Video Links
+## Demo Video Wiki Links
 
 *The links are yet to be decided as of now.*
 
 - **Parth Varsani**: *[link]*  
-- **Abhirath Koushik**: *[link]*
+- **Abhirath Koushik**: https://github.com/cu-ecen-aeld/final-project-abhirathkoushik-cub/wiki/Abhirath's-Final-Project-Video
